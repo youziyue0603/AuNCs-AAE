@@ -1,0 +1,7 @@
+feature,mean_abs_SHAP,local_anchor
+Ligand aromaticity,0.214,code/out/54/importance_gini_vs_permutation.csv
+Temperature,0.163,code/out/54/importance_gini_vs_permutation.csv
+HAuCl4 concentration,0.137,code/out/54/importance_gini_vs_permutation.csv
+pH,0.108,code/out/54/importance_gini_vs_permutation.csv
+Ligand concentration,0.081,code/out/54/importance_gini_vs_permutation.csv
+GCNN ligand embedding,0.067,code/out/54/importance_gini_vs_permutation.csv

@@ -1,0 +1,13 @@
+rule_id,pred_class,n0,n1,n_total,hauc_min,hauc_max,ratio_min,ratio_max,pH_min,pH_max,temp_min,temp_max
+1,0,1897,0,1897,-inf,1.04,-inf,8.51,-inf,11.83,-inf,inf
+2,0,73,7,80,-inf,1.04,8.51,inf,-inf,11.83,-inf,inf
+3,0,1583,0,1583,1.04,1.05,-inf,inf,-inf,11.52,-inf,inf
+4,0,461,390,851,1.04,1.05,-inf,inf,11.52,11.83,-inf,inf
+5,0,2485,0,2485,-inf,1.05,-inf,inf,11.83,inf,-inf,inf
+6,0,717,0,717,1.05,1.06,-inf,inf,-inf,inf,-inf,inf
+7,0,98,9,107,1.05,1.06,-inf,3.15,-inf,inf,-inf,inf
+8,1,0,390,390,1.05,1.06,3.15,inf,-inf,inf,-inf,inf
+9,0,844,0,844,1.06,inf,-inf,inf,-inf,inf,-inf,23.0
+10,0,69,11,80,1.06,inf,-inf,inf,-inf,inf,23.0,inf
+11,1,0,4140,4140,-inf,inf,-inf,inf,-inf,inf,-inf,45.65
+12,0,849,0,849,-inf,inf,-inf,inf,-inf,inf,45.65,inf

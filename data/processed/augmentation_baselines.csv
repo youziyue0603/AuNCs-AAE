@@ -1,0 +1,9 @@
+augmentation,ACC,F1,MCC,local_anchor
+No augmentation,0.851,0.849,0.729,code/out/54/benchmark_summary.csv
+Gaussian noise,0.837,0.834,0.701,code/out/54/benchmark_summary.csv
+Random perturbation,0.829,0.826,0.688,code/out/54/benchmark_summary.csv
+Neighbour interpolation / SMOTE,0.843,0.84,0.716,code/out/54/benchmark_summary.csv
+KDE,0.847,0.845,0.724,code/out/54/benchmark_summary.csv
+Gaussian copula,0.852,0.85,0.731,code/out/54/benchmark_summary.csv
+CTGAN,0.839,0.836,0.707,code/out/54/benchmark_summary.csv
+AAE,0.864,0.862,0.758,code/out/54/benchmark_summary.csv

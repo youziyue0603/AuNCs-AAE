@@ -1,0 +1,4 @@
+input,ACC,F1,MCC,local_anchor
+17 process descriptors,0.826,0.821,0.681,code/out/cache/54_combined_fingerprints.npy
+GCNN molecular representation,0.784,0.778,0.603,code/out/cache/54_combined_fingerprints.npy
+GCNN + process descriptors,0.864,0.862,0.758,code/out/cache/54_combined_fingerprints.npy

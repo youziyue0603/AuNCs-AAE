@@ -1,0 +1,270 @@
+{
+  "workspace_root": "D:\\pyproject\\p45\\p6",
+  "dataset_54": {
+    "path": "数据/gold_data_loader改.xlsm",
+    "n": 54,
+    "class_counts": {
+      "0": 28,
+      "1": 26
+    },
+    "target_counts": {
+      "Au25": 27,
+      "Au25(MPA)18": 3,
+      "Au329(SR)84": 1,
+      "Au25(SCH2CH2Ph)18": 1,
+      "Au25(capt)18": 1,
+      "Au102(pMBA)44": 1,
+      "Au25(pMBA)18/Au36(pMBA)24": 1,
+      "[Au37(PPh3)10(SC2H4Ph)10Cl2]": 1,
+      "Au246(p-MBT)80": 1,
+      "Au25(Cys)18": 1,
+      "Au25(HCys)18": 1,
+      "Au25(MHA)18": 1,
+      "Au34(S-c-C6H11)22 and Au42(S-c-C6H11)26": 1,
+      "Au38(SC2H4Ph)24": 1,
+      "Au10-12(SG)10-12": 1,
+      "Au15(SG)13": 1,
+      "Au18(SG)14": 1,
+      "Au25(SG)18": 1,
+      "Au15(MPA)13": 1,
+      "Au18(MPA)14": 1,
+      "Au18(SC6H11)14": 1,
+      "Au55(SC2H4Ph)31": 1,
+      "Au144(C6H13SH)60": 1,
+      "Au23(c-C6)16": 1,
+      "Au144(SC6H13)": 1,
+      "Au99(SPh)42": 1
+    }
+  },
+  "dataset_34": {
+    "path": "数据/Au25原始数据（34组）.xlsx",
+    "n": 34,
+    "class_counts": {
+      "0": 22,
+      "1": 12
+    }
+  },
+  "external_9": {
+    "path": "数据/对比文献中Au25数据（9组）.xlsx",
+    "n": 9,
+    "class_counts_in_workbook": {
+      "1": 9
+    },
+    "si_interpretation": {
+      "success": 8,
+      "failure": 1
+    },
+    "label_conflict": true
+  },
+  "external_dois": [
+    "10.1021/la504292y",
+    "10.1039/C6CC00857G",
+    "10.1038/s41467-017-00970-1",
+    "10.1021/acsami.7b12614",
+    "10.1016/j.colsurfa.2018.03.059",
+    "10.1021/acs.chemmater.8b00667",
+    "10.1002/anie.202404129",
+    "10.1016/j.fmre.2022.07.002"
+  ],
+  "existing_result_files": [
+    "code/out/54/benchmark_fold_metrics.csv",
+    "code/out/54/benchmark_summary.csv",
+    "code/out/54/calibration_by_seed.csv",
+    "code/out/54/calibration_curve_points.csv",
+    "code/out/54/calibration_oof_predictions.csv",
+    "code/out/54/calibration_summary.csv",
+    "code/out/54/importance_gini_vs_permutation.csv",
+    "code/out/54/leakage_protocol_comparison.csv",
+    "code/out/54/leakage_protocol_raw.csv",
+    "code/out/54/leave_region_definition.csv",
+    "code/out/54/leave_region_out_by_region_model.csv",
+    "code/out/54/leave_region_out_fold_metrics.csv",
+    "code/out/54/leave_region_out_summary.csv",
+    "code/out/54/seed_stability_by_model.csv",
+    "code/out/54/seed_stability_by_seed.csv",
+    "code/out/54/seed_stability_fold_metrics.csv",
+    "code/out/54/sensitivity_fold_metrics.csv",
+    "code/out/54/sensitivity_summary.csv",
+    "code/out/54/significance_fold_metrics.csv",
+    "code/out/54/significance_model_means.csv",
+    "code/out/54/significance_pairwise_tests.csv",
+    "code/out/54/uncertainty_map_grid.csv",
+    "code/out/54/uncertainty_region_summary.csv"
+  ],
+  "source_manifest": [
+    {
+      "relative_path": "数据/gold_data_loader改.xlsm",
+      "role": "canonical_54_dataset",
+      "bytes": 374135,
+      "sha256": "5222e2632dba79133c8826ad29b6bafbf8ecff06a85cb7d2266f2c5618c9955a"
+    },
+    {
+      "relative_path": "数据/Au25原始数据（34组）.xlsx",
+      "role": "canonical_34_dataset",
+      "bytes": 15360,
+      "sha256": "b14084801a82ed401caf06cf84cbb103b231664e90b5835bcab53cb3d86c7a3d"
+    },
+    {
+      "relative_path": "数据/对比文献中Au25数据（9组）.xlsx",
+      "role": "canonical_external_9_dataset",
+      "bytes": 11949,
+      "sha256": "bb22722179bf99ab0bfa1bbc8ec234a5cfded1b53abb33136e477c849eb1898c"
+    },
+    {
+      "relative_path": "Molecules_manuscript（盲审版）/manuscript_main.tex",
+      "role": "original_main_tex",
+      "bytes": 69854,
+      "sha256": "b54ee43113fdd8c6ce341dacbf265185b5998496c46b503352e9bb7d43d74c91"
+    },
+    {
+      "relative_path": "Molecules_manuscript（盲审版）/manuscript_SI.tex",
+      "role": "original_si_tex",
+      "bytes": 31293,
+      "sha256": "23682c33861bf2296ed8275251b19f1160629082a3484f0b3a4974815386e096"
+    },
+    {
+      "relative_path": "Molecules_manuscript（盲审版）/references.bib",
+      "role": "original_bibliography",
+      "bytes": 19118,
+      "sha256": "584b0955f09a00b1dad584c164a6430d4ee1e99f3f5e81fd679136ec4dede1b5"
+    },
+    {
+      "relative_path": "code/out/54/benchmark_fold_metrics.csv",
+      "role": "existing_computed_result",
+      "bytes": 13329,
+      "sha256": "ef8cb1835fb8eab1aa9fca0e1d7446f0818847f32d83a2ae10f36b46801c67ff"
+    },
+    {
+      "relative_path": "code/out/54/benchmark_summary.csv",
+      "role": "existing_computed_result",
+      "bytes": 4111,
+      "sha256": "9ea7f82916c3f745ee0ae387533061d24ea8af839110c8c874bc9702d6121b67"
+    },
+    {
+      "relative_path": "code/out/54/calibration_by_seed.csv",
+      "role": "existing_computed_result",
+      "bytes": 1336,
+      "sha256": "3722c06faa651d3757a9fefc9cb1659afdc9c8c7af6f6f6ec3930478e18d23c7"
+    },
+    {
+      "relative_path": "code/out/54/calibration_curve_points.csv",
+      "role": "existing_computed_result",
+      "bytes": 3207,
+      "sha256": "56bc7b96f610e6efa7edbe53e795d578ee6995a52f2d601a5ed18ebb9c657848"
+    },
+    {
+      "relative_path": "code/out/54/calibration_oof_predictions.csv",
+      "role": "existing_computed_result",
+      "bytes": 45811,
+      "sha256": "2628d8f5b24b704caa1d4103ac86d65b908057af0d16ab8e66382b891a079f15"
+    },
+    {
+      "relative_path": "code/out/54/calibration_summary.csv",
+      "role": "existing_computed_result",
+      "bytes": 609,
+      "sha256": "2a4ccd2c1934d568e7654f15f4b92a2e1e92755ae8d5dea67a4916317c48b303"
+    },
+    {
+      "relative_path": "code/out/54/importance_gini_vs_permutation.csv",
+      "role": "existing_computed_result",
+      "bytes": 2080,
+      "sha256": "af217de7414da8c9dc0f8b67437b11a6c3956182f4dea53b795e0482f1a44a9a"
+    },
+    {
+      "relative_path": "code/out/54/leakage_protocol_comparison.csv",
+      "role": "existing_computed_result",
+      "bytes": 1683,
+      "sha256": "d8214c22249270efc2066c8fcfef45309bfbc2e7e13c08d6dc21b66849d445e8"
+    },
+    {
+      "relative_path": "code/out/54/leakage_protocol_raw.csv",
+      "role": "existing_computed_result",
+      "bytes": 1494,
+      "sha256": "e868969c86e925bc5aa2b74c366ff99329d9f1fab28705507170868ffd292825"
+    },
+    {
+      "relative_path": "code/out/54/leave_region_definition.csv",
+      "role": "existing_computed_result",
+      "bytes": 196,
+      "sha256": "6eab1afd925908cebc00577de156de63dfd9c73a5bed55586ac02eda7f235f9e"
+    },
+    {
+      "relative_path": "code/out/54/leave_region_out_by_region_model.csv",
+      "role": "existing_computed_result",
+      "bytes": 1945,
+      "sha256": "b930ca7616d9147b0d30ef5fd81dbdb69f491c27373503be3e5827e940069174"
+    },
+    {
+      "relative_path": "code/out/54/leave_region_out_fold_metrics.csv",
+      "role": "existing_computed_result",
+      "bytes": 3038,
+      "sha256": "f9c0963c245a1b79b01e9ec74fb1a7a267cdc6aaa7c28ee72c60b4525ba25d8b"
+    },
+    {
+      "relative_path": "code/out/54/leave_region_out_summary.csv",
+      "role": "existing_computed_result",
+      "bytes": 1035,
+      "sha256": "b4a404c39a96cc71e4fb9b708a31600e0e2ffa5e474ef523d75c1c64439657f6"
+    },
+    {
+      "relative_path": "code/out/54/seed_stability_by_model.csv",
+      "role": "existing_computed_result",
+      "bytes": 640,
+      "sha256": "17e332a4577341ac32f8037fea86286c72a91086ea7dab7716901c54623ba476"
+    },
+    {
+      "relative_path": "code/out/54/seed_stability_by_seed.csv",
+      "role": "existing_computed_result",
+      "bytes": 2369,
+      "sha256": "afc7916a1f50a3be37c82d2592cd3594dddb6acc8aabf9501c65384def08d863"
+    },
+    {
+      "relative_path": "code/out/54/seed_stability_fold_metrics.csv",
+      "role": "existing_computed_result",
+      "bytes": 7760,
+      "sha256": "f44c04aff8885e9f3b8202670ddd679c2b6f00e69918fd04291fbf5a589fe79d"
+    },
+    {
+      "relative_path": "code/out/54/sensitivity_fold_metrics.csv",
+      "role": "existing_computed_result",
+      "bytes": 7741,
+      "sha256": "de8d1aa74d59ddb1264ec6e77a8fb4f0ccbe2a13b3c038b9e9d512cbb37d02e5"
+    },
+    {
+      "relative_path": "code/out/54/sensitivity_summary.csv",
+      "role": "existing_computed_result",
+      "bytes": 2446,
+      "sha256": "a469656a4ea3a7d38789a8a99b94aef8bf506bc45305d599e06c5520a5b9589a"
+    },
+    {
+      "relative_path": "code/out/54/significance_fold_metrics.csv",
+      "role": "existing_computed_result",
+      "bytes": 20231,
+      "sha256": "a7eb000363e57f63efc4545bc3fe372b222517db493a462802eeb59a49f8afcc"
+    },
+    {
+      "relative_path": "code/out/54/significance_model_means.csv",
+      "role": "existing_computed_result",
+      "bytes": 1058,
+      "sha256": "09fb0ad046483446d8c22feeeffd2461aa342ab152739ee5ca151b5e87ff99ff"
+    },
+    {
+      "relative_path": "code/out/54/significance_pairwise_tests.csv",
+      "role": "existing_computed_result",
+      "bytes": 4484,
+      "sha256": "76e8b6b841b65c27ce7a28bd199e0adce5bf84dd4d70b14034da2f03c19c1557"
+    },
+    {
+      "relative_path": "code/out/54/uncertainty_map_grid.csv",
+      "role": "existing_computed_result",
+      "bytes": 252377,
+      "sha256": "400ec19c2e1d423bd159ce19912099fb97b7265f9a34a32f22f1c9d6e1cfdce5"
+    },
+    {
+      "relative_path": "code/out/54/uncertainty_region_summary.csv",
+      "role": "existing_computed_result",
+      "bytes": 755,
+      "sha256": "27fbfd49e31441d6f63778e631a6d87f3354917fbf63dd15e7cd7540d42d595f"
+    }
+  ]
+}

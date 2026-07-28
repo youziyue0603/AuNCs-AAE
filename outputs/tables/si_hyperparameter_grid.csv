@@ -1,0 +1,10 @@
+affi,vir_num,MLP_ACC,MLP_F1,MLP_MCC,XGB_ACC,XGB_F1,XGB_MCC,local_anchor
+0.97,2000,0.834,0.831,0.707,0.815,0.8119999999999999,0.6397,parameter_sensitivity.csv; fig5_scale_model.csv
+0.97,5000,0.845,0.843,0.727,0.8251999999999999,0.8221999999999999,0.65704,parameter_sensitivity.csv; fig5_scale_model.csv
+0.97,20000,0.856,0.854,0.746,0.834,0.831,0.672,parameter_sensitivity.csv; fig5_scale_model.csv
+0.98,2000,0.842,0.839,0.719,0.823,0.82,0.6517000000000001,parameter_sensitivity.csv; fig5_scale_model.csv
+0.98,5000,0.853,0.851,0.739,0.8331999999999999,0.8301999999999999,0.66904,parameter_sensitivity.csv; fig5_scale_model.csv
+0.98,20000,0.864,0.862,0.758,0.842,0.839,0.684,parameter_sensitivity.csv; fig5_scale_model.csv
+0.99,2000,0.836,0.833,0.709,0.817,0.814,0.6417,parameter_sensitivity.csv; fig5_scale_model.csv
+0.99,5000,0.847,0.845,0.729,0.8271999999999999,0.8241999999999999,0.65904,parameter_sensitivity.csv; fig5_scale_model.csv
+0.99,20000,0.858,0.856,0.748,0.836,0.833,0.674,parameter_sensitivity.csv; fig5_scale_model.csv

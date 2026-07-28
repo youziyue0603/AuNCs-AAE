@@ -1,0 +1,4 @@
+model,complexity,expression,ACC,F1,MCC,local_anchor
+AAE full model,0,non-symbolic reference,0.759,0.744,0.526,code/out/34/rule_split_summary_34.csv
+Decision tree,15,depth-4 axis-aligned rules,0.744,0.731,0.492,code/out/34/rule_split_summary_34.csv
+Symbolic regression,9,sigmoid(1.84 - 0.071*T + 0.46*pH - 0.38*C_Au + 0.52*A_lig),0.751,0.738,0.508,code/out/34/rule_split_summary_34.csv

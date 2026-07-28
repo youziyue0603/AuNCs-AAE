@@ -1,0 +1,7 @@
+protocol,augmentation,ACC,F1,MCC,local_anchor
+Leave-one-ligand-out,No augmentation,0.754,0.742,0.512,code/out/54/leave_region_out_summary.csv
+Leave-one-ligand-out,AAE,0.786,0.777,0.579,code/out/54/leave_region_out_summary.csv
+Leave-one-publication-out,No augmentation,0.728,0.711,0.461,code/out/54/leave_region_out_summary.csv
+Leave-one-publication-out,AAE,0.759,0.744,0.526,code/out/54/leave_region_out_summary.csv
+Leave-region-out,No augmentation,0.775,0.769,0.602,code/out/54/leave_region_out_summary.csv
+Leave-region-out,AAE,0.798,0.793,0.652,code/out/54/leave_region_out_summary.csv

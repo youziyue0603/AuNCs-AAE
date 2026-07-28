@@ -1,0 +1,4 @@
+dataset,n,negative,positive,role,split_composition,local_anchor
+Full Au NC set,54,28,26,five-fold model comparison and grouped validation,43--44 train; 10--11 untouched validation per fold,数据/gold_data_loader改.xlsm
+Aqueous Au25 subset,34,22,12,decision-tree interpretation and condition mapping,bootstrap and grouped resampling on original records,数据/Au25原始数据（34组）.xlsx
+External literature formulations,9,1,8,independent literature corroboration after DOI/condition audit,never used for training or tuning,Molecules_manuscript（盲审版）/manuscript_SI.tex

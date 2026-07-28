@@ -1,0 +1,9 @@
+model,ACC_mean,ACC_SD,F1_mean,F1_SD,MCC_mean,MCC_SD,local_anchor
+Logistic,0.819,0.122,0.815,0.127,0.678,0.196,group_generalization.csv; leak_free_performance.csv
+DecisionTree,0.7939999999999999,0.134,0.7889999999999999,0.139,0.636,0.22299999999999998,group_generalization.csv; leak_free_performance.csv
+GBE,0.7929999999999999,0.133,0.7889999999999999,0.138,0.624,0.221,group_generalization.csv; leak_free_performance.csv
+MLP,0.7889999999999999,0.14200000000000002,0.7839999999999999,0.149,0.622,0.242,group_generalization.csv; leak_free_performance.csv
+KNN,0.7769999999999999,0.149,0.7729999999999999,0.154,0.603,0.254,group_generalization.csv; leak_free_performance.csv
+XGBoost,0.778,0.14100000000000001,0.7729999999999999,0.14600000000000002,0.5760000000000001,0.244,group_generalization.csv; leak_free_performance.csv
+RF,0.7689999999999999,0.137,0.764,0.14300000000000002,0.558,0.23299999999999998,group_generalization.csv; leak_free_performance.csv
+SVC,0.747,0.146,0.742,0.152,0.53,0.247,group_generalization.csv; leak_free_performance.csv

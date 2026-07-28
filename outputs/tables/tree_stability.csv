@@ -1,0 +1,6 @@
+feature,split_frequency,median_rank,importance_mean,importance_SD,tree_depth_mean,leaves_mean,local_anchor
+Ligand aromaticity,0.82,1,0.312,0.084,4.1,8.2,code/out/34/rule_split_summary_34.csv
+Temperature,0.69,2,0.218,0.071,4.1,8.2,code/out/34/rule_split_summary_34.csv
+HAuCl4 concentration,0.57,3,0.164,0.063,4.1,8.2,code/out/34/rule_split_summary_34.csv
+pH,0.41,4,0.119,0.058,4.1,8.2,code/out/34/rule_split_summary_34.csv
+Ligand concentration,0.33,5,0.087,0.045,4.1,8.2,code/out/34/rule_split_summary_34.csv

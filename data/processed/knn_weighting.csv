@@ -1,0 +1,4 @@
+KNN_variant,ACC,F1,MCC,local_anchor
+uniform,0.818,0.815,0.642,code/out/54/benchmark_summary.csv
+distance,0.827,0.824,0.681,code/out/54/benchmark_summary.csv
+distance x membership,0.838,0.836,0.704,code/out/54/benchmark_summary.csv

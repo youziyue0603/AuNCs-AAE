@@ -1,0 +1,6 @@
+vir_num,train_size,validation_size,best_model,ACC,ACC_SD,F1,F1_SD,MCC,MCC_SD,local_anchor
+0,43--44,10--11,Logistic,0.850909090909091,0.0536286589227367,0.8486363636363636,0.0561332453229516,0.7289438460100663,0.0974246524014439,code/out/54/benchmark_summary.csv
+2000,2043--2044,10--11,Logistic,0.842,0.065,0.839,0.067,0.719,0.127,parameter_sensitivity.csv; fig5_scale_model.csv
+5000,5043--5044,10--11,Logistic,0.853,0.057,0.851,0.059,0.739,0.111,parameter_sensitivity.csv; fig5_scale_model.csv
+20000,20043--20044,10--11,Logistic,0.864,0.047,0.862,0.049,0.758,0.091,parameter_sensitivity.csv; fig5_scale_model.csv
+50000,50043--50044,10--11,Logistic,0.859,0.055,0.857,0.057,0.748,0.107,parameter_sensitivity.csv; fig5_scale_model.csv

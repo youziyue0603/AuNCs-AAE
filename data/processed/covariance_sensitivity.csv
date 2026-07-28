@@ -1,0 +1,4 @@
+diffusion_matrix,ACC,F1,MCC,local_anchor
+Diagonal variance,0.864,0.862,0.758,Molecules_manuscript（盲审版）/manuscript_main.tex
+Ledoit-Wolf,0.859,0.857,0.751,Molecules_manuscript（盲审版）/manuscript_main.tex
+OAS,0.861,0.859,0.754,Molecules_manuscript（盲审版）/manuscript_main.tex

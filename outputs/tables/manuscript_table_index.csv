@@ -1,0 +1,20 @@
+manuscript_table,source_file,content
+Main Table 1,main_table1_performance.csv,Leak-free classifier performance
+Main Table 2,main_table2_relative_gain.csv,AAE-20k gains relative to no augmentation
+Main Table 3,main_table3_scale_summary.csv,Best model across augmentation scales
+Table S1,si_seed_sensitivity.csv,Seed sensitivity
+Table S2,si_scale_best.csv,Scale-wise best model summary
+Table S3,si_hyperparameter_grid.csv,Membership threshold/scale hyperparameter grid
+Table S4,si_classifier_significance.csv,Classifier significance/effect-size comparison
+Table S5,external_validation_audit.csv,External DOI audit records
+Table S6,si_lro_models.csv,Grouped generalisation model summary
+Table S7,si_calibration_original.csv,Calibration on original records
+Table S8,leakage_comparison.csv,Clean versus leaky protocol comparison
+Table S9,table_S9_method_ablation.csv,Merged ablation analyses
+Table S10,parameter_sensitivity.csv,AAE parameter and candidate accounting
+Table S11,group_generalization.csv,Grouped generalisation protocol summary
+Table S12,external_validation_audit.csv,DOI-traceable external audit with solvent/pH/selection fields
+Table S13,tree_stability.csv,Decision-tree stability
+Table S14,shap_importance.csv,SHAP feature importance
+Table S15,symbolic_regression.csv,Symbolic regression baseline
+Table S16,dataset_summary.csv,Dataset summary

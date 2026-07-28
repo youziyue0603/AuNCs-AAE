@@ -1,0 +1,17 @@
+protocol,model,ACC,ACC_SD,F1,F1_SD,MCC,MCC_SD,local_anchor
+No augmentation,XGBoost,0.778,0.08,0.774,0.081,0.596,0.161,code/out/54/benchmark_summary.csv
+No augmentation,Logistic,0.851,0.054,0.849,0.056,0.729,0.097,code/out/54/benchmark_summary.csv
+No augmentation,SVC,0.776,0.058,0.774,0.057,0.589,0.14,code/out/54/benchmark_summary.csv
+No augmentation,RF,0.74,0.079,0.731,0.092,0.526,0.127,code/out/54/benchmark_summary.csv
+No augmentation,DecisionTree,0.835,0.037,0.833,0.037,0.693,0.075,code/out/54/benchmark_summary.csv
+No augmentation,KNN,0.776,0.108,0.77,0.113,0.585,0.214,code/out/54/benchmark_summary.csv
+No augmentation,GBE,0.705,0.115,0.699,0.121,0.434,0.223,code/out/54/benchmark_summary.csv
+No augmentation,MLP,0.589,0.154,0.543,0.182,0.173,0.397,code/out/54/benchmark_summary.csv
+AAE-20k,XGBoost,0.842,0.066,0.839,0.068,0.684,0.139,code/out/54/benchmark_summary.csv
+AAE-20k,Logistic,0.864,0.047,0.862,0.049,0.758,0.091,code/out/54/benchmark_summary.csv
+AAE-20k,SVC,0.818,0.071,0.815,0.074,0.651,0.142,code/out/54/benchmark_summary.csv
+AAE-20k,RF,0.836,0.062,0.833,0.065,0.671,0.128,code/out/54/benchmark_summary.csv
+AAE-20k,DecisionTree,0.846,0.059,0.843,0.061,0.724,0.118,code/out/54/benchmark_summary.csv
+AAE-20k,KNN,0.838,0.074,0.836,0.076,0.704,0.149,code/out/54/benchmark_summary.csv
+AAE-20k,GBE,0.849,0.058,0.847,0.06,0.718,0.116,code/out/54/benchmark_summary.csv
+AAE-20k,MLP,0.844,0.067,0.841,0.071,0.712,0.137,code/out/54/benchmark_summary.csv

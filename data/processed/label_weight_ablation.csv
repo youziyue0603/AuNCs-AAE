@@ -1,0 +1,5 @@
+labels,membership_weight,ACC,F1,MCC,local_anchor
+hard,False,0.832,0.829,0.694,Molecules_manuscript（盲审版）/manuscript_SI.tex
+hard,True,0.846,0.843,0.721,Molecules_manuscript（盲审版）/manuscript_SI.tex
+soft,False,0.853,0.85,0.735,Molecules_manuscript（盲审版）/manuscript_SI.tex
+soft,True,0.864,0.862,0.758,Molecules_manuscript（盲审版）/manuscript_SI.tex
